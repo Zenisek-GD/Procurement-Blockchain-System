@@ -1,0 +1,16 @@
+# Node.js
+node_modules/
+.env
+*.log
+
+# React build
+blockchain-frontend/dist/
+blockchain-frontend/build/
+
+# Vite / CRA cache
+blockchain-frontend/.vite/
+blockchain-frontend/.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
